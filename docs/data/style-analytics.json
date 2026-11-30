@@ -1,17 +1,17 @@
 {
-  "run_count": 200,
-  "output_count": 3000,
-  "latest_run_date": "2026-11-29",
+  "run_count": 201,
+  "output_count": 3015,
+  "latest_run_date": "2026-11-30",
   "recent_window_days": 7,
   "styles": [
     {
       "style": "palette_cinematic",
-      "count": 510,
-      "average_score": 85.45,
+      "count": 515,
+      "average_score": 85.43,
       "best_score": 95.14,
-      "daily_wins": 95,
-      "source_wins": 128,
-      "recent_7_day_average": 84.81,
+      "daily_wins": 96,
+      "source_wins": 129,
+      "recent_7_day_average": 84.52,
       "best_output": {
         "algorithm": "palette_cinematic",
         "algorithm_description": "Palette-aware cinematic split tone based on dominant hues.",
@@ -122,12 +122,12 @@
     },
     {
       "style": "film_faded",
-      "count": 848,
-      "average_score": 85.02,
+      "count": 852,
+      "average_score": 85.03,
       "best_score": 95.25,
       "daily_wins": 27,
-      "source_wins": 345,
-      "recent_7_day_average": 85.29,
+      "source_wins": 347,
+      "recent_7_day_average": 85.33,
       "best_output": {
         "algorithm": "diversity_explorer",
         "algorithm_description": "Experimental wide sampler that explores varied looks.",
@@ -234,12 +234,12 @@
     },
     {
       "style": "monochrome_editorial",
-      "count": 106,
-      "average_score": 84.63,
+      "count": 107,
+      "average_score": 84.68,
       "best_score": 91.22,
       "daily_wins": 0,
       "source_wins": 0,
-      "recent_7_day_average": 87.23,
+      "recent_7_day_average": 87.77,
       "best_output": {
         "algorithm": "monochrome_editorial",
         "algorithm_description": "Black-and-white editorial grade for shape and contrast.",
@@ -345,12 +345,12 @@
     },
     {
       "style": "adaptive_auto_enhance",
-      "count": 347,
-      "average_score": 82.38,
+      "count": 350,
+      "average_score": 82.4,
       "best_score": 91.59,
       "daily_wins": 0,
       "source_wins": 6,
-      "recent_7_day_average": 82.36,
+      "recent_7_day_average": 82.53,
       "best_output": {
         "algorithm": "adaptive_auto_enhance",
         "algorithm_description": "Source-aware exposure, contrast, and saturation correction.",
@@ -456,12 +456,12 @@
     },
     {
       "style": "pastel_duotone",
-      "count": 267,
-      "average_score": 82.17,
+      "count": 269,
+      "average_score": 82.15,
       "best_score": 93.22,
       "daily_wins": 3,
       "source_wins": 39,
-      "recent_7_day_average": 83.06,
+      "recent_7_day_average": 82.47,
       "best_output": {
         "algorithm": "diversity_explorer",
         "algorithm_description": "Experimental wide sampler that explores varied looks.",
@@ -577,7 +577,7 @@
       "best_score": 97.3,
       "daily_wins": 70,
       "source_wins": 70,
-      "recent_7_day_average": 87.77,
+      "recent_7_day_average": 87.43,
       "best_output": {
         "best_for_source_today": true,
         "grain_seed_hex": "0x46e69dc895b97f5d",
@@ -634,7 +634,7 @@
       "best_score": 90.66,
       "daily_wins": 0,
       "source_wins": 7,
-      "recent_7_day_average": 78.05,
+      "recent_7_day_average": 78.32,
       "best_output": {
         "algorithm": "style_range",
         "algorithm_description": "Backward-compatible fixed style range sampler.",
@@ -745,7 +745,7 @@
       "best_score": 94.46,
       "daily_wins": 5,
       "source_wins": 5,
-      "recent_7_day_average": 70.94,
+      "recent_7_day_average": 70.87,
       "best_output": {
         "best_for_source_today": true,
         "grain_seed_hex": "0xdeefa17585a08044",
