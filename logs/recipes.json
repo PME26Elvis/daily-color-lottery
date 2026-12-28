@@ -5357,6 +5357,103 @@
     "replay_command": "python -m src.generate --recipe recipe-11a8c978e9bb68aa"
   },
   {
+    "recipe_id": "recipe-e5d93e6342eacdff",
+    "name": "Palette Cinematic · colorful",
+    "source_output_path": "output/archive/2026-12-28/coffee-shop-outdoor/2026-12-28T10-51-50Z_01_palette_cinematic.jpg",
+    "source_run_id": "2026-12-28T10-51-50Z",
+    "algorithm": "palette_cinematic",
+    "style": "palette_cinematic",
+    "params": {
+      "brightness": 0.017215,
+      "contrast": 1.100556,
+      "exposure": 0.144249,
+      "fade": 0.017759,
+      "gamma": 0.926611,
+      "grain": 0.019254,
+      "highlight_tone": "#FFAA4D",
+      "highlights": -0.049295,
+      "saturation": 1.113832,
+      "shadow_tone": "#243B8F",
+      "shadows": 0.012724,
+      "split_balance": 0.053077,
+      "split_strength": 0.353503,
+      "temperature": 0.127063,
+      "tint": -0.029056,
+      "vibrance": 0.208672,
+      "vignette": 0.130688
+    },
+    "grain_seed_policy": {
+      "mode": "regenerate",
+      "source_seed_hex": "0xc9c57b65"
+    },
+    "source_profile": {
+      "mean_luminance": 0.5167,
+      "luminance_std": 0.2037,
+      "clipping_ratio": 0.00443,
+      "mean_saturation": 0.2585,
+      "dominant_palette": [
+        "#6188BA",
+        "#749BCA",
+        "#32404A",
+        "#7AA3D1",
+        "#BECBD8"
+      ],
+      "hue_spread": 0.0826,
+      "temperature_bias": -0.2494,
+      "sharpness_local_contrast": 0.01709,
+      "profile_tags": [
+        "colorful"
+      ],
+      "profile_bucket": "colorful"
+    },
+    "source_profile_bucket": "colorful",
+    "score_summary": {
+      "score": 93.91,
+      "components": {
+        "score": 93.91,
+        "contrast": 97.58,
+        "exposure_balance": 91.31,
+        "saturation_balance": 68.95,
+        "detail": 99.24,
+        "exposure_score": 93.76,
+        "contrast_score": 97.58,
+        "saturation_score": 99.99,
+        "clipping_score": 97.39,
+        "sharpness_score": 99.24,
+        "color_balance_score": 68.96,
+        "palette_diversity_score": 95.11,
+        "local_contrast_score": 73.08,
+        "highlight_rolloff_score": 97.83,
+        "distinctiveness_score": 97.55,
+        "composition_safety_score": 94.74,
+        "skin_tone_guard_score": 64.74,
+        "palette_harmony_score": 99.94,
+        "dynamic_range_score": 92.81,
+        "mood_distinctiveness_score": 97.55,
+        "artifact_risk_score": 97.91,
+        "mean_luminance": 0.5718,
+        "luminance_std": 0.1934,
+        "mean_saturation": 0.2174,
+        "clip_ratio": 0.00522,
+        "sharpness_raw": 0.05458
+      }
+    },
+    "palette": [
+      "#7A95B8",
+      "#93ABC9",
+      "#424E63",
+      "#A5B1C8",
+      "#D9C8B1"
+    ],
+    "tags": [
+      "cinematic",
+      "warm",
+      "colorful-source friendly"
+    ],
+    "created_date": "2026-12-28",
+    "replay_command": "python -m src.generate --recipe recipe-e5d93e6342eacdff"
+  },
+  {
     "recipe_id": "recipe-7d0699bfe0e0b6ff",
     "name": "Palette Cinematic · colorful",
     "source_output_path": "output/archive/2026-12-08/coffee-shop-outdoor/2026-12-08T13-56-44Z_01_palette_cinematic.jpg",
@@ -28243,6 +28340,101 @@
     ],
     "created_date": "2026-09-09",
     "replay_command": "python -m src.generate --recipe recipe-02dc1e2a553c84ad"
+  },
+  {
+    "recipe_id": "recipe-dd4442e872ed4a50",
+    "name": "Film Faded · colorful",
+    "source_output_path": "output/archive/2026-12-28/coffee-shop-outdoor/2026-12-28T10-51-50Z_02_film_faded.jpg",
+    "source_run_id": "2026-12-28T10-51-50Z",
+    "algorithm": "diversity_explorer",
+    "style": "film_faded",
+    "params": {
+      "brightness": 0.015756,
+      "contrast": 1.395596,
+      "exposure": -0.065437,
+      "fade": 0.133388,
+      "gamma": 1.027805,
+      "grain": 0.019305,
+      "highlights": 0.04241,
+      "saturation": 0.800156,
+      "shadows": 0.104635,
+      "temperature": 0.069309,
+      "tint": -0.023412,
+      "vibrance": 0.128459,
+      "vignette": 0.239471
+    },
+    "grain_seed_policy": {
+      "mode": "regenerate",
+      "source_seed_hex": "0x42842a63"
+    },
+    "source_profile": {
+      "mean_luminance": 0.5167,
+      "luminance_std": 0.2037,
+      "clipping_ratio": 0.00443,
+      "mean_saturation": 0.2585,
+      "dominant_palette": [
+        "#6188BA",
+        "#749BCA",
+        "#32404A",
+        "#7AA3D1",
+        "#BECBD8"
+      ],
+      "hue_spread": 0.0826,
+      "temperature_bias": -0.2494,
+      "sharpness_local_contrast": 0.01709,
+      "profile_tags": [
+        "colorful"
+      ],
+      "profile_bucket": "colorful"
+    },
+    "source_profile_bucket": "colorful",
+    "score_summary": {
+      "score": 91.2,
+      "components": {
+        "score": 91.2,
+        "contrast": 97.21,
+        "exposure_balance": 97.34,
+        "saturation_balance": 59.77,
+        "detail": 98.11,
+        "exposure_score": 97.96,
+        "contrast_score": 97.21,
+        "saturation_score": 98.6,
+        "clipping_score": 99.37,
+        "sharpness_score": 98.11,
+        "color_balance_score": 60.61,
+        "palette_diversity_score": 54.62,
+        "local_contrast_score": 72.56,
+        "highlight_rolloff_score": 95.73,
+        "distinctiveness_score": 98.46,
+        "composition_safety_score": 98.46,
+        "skin_tone_guard_score": 54.61,
+        "palette_harmony_score": 80.96,
+        "dynamic_range_score": 94.3,
+        "mood_distinctiveness_score": 98.46,
+        "artifact_risk_score": 99.5,
+        "mean_luminance": 0.5406,
+        "luminance_std": 0.1914,
+        "mean_saturation": 0.1932,
+        "clip_ratio": 0.00126,
+        "sharpness_raw": 0.05396
+      }
+    },
+    "palette": [
+      "#6C87A9",
+      "#849FC1",
+      "#414C56",
+      "#91ADD1",
+      "#C9CFD8"
+    ],
+    "tags": [
+      "high contrast",
+      "muted",
+      "warm",
+      "low-light friendly",
+      "colorful-source friendly"
+    ],
+    "created_date": "2026-12-28",
+    "replay_command": "python -m src.generate --recipe recipe-dd4442e872ed4a50"
   },
   {
     "recipe_id": "recipe-ae05dab1f4b091ef",
@@ -75805,6 +75997,101 @@
     "replay_command": "python -m src.generate --recipe recipe-9687fcadd3019422"
   },
   {
+    "recipe_id": "recipe-14cfb4bc47e6209e",
+    "name": "Film Faded · low-light",
+    "source_output_path": "output/archive/2026-12-28/kb-hi75c-wob-2/2026-12-28T10-51-50Z_01_film_faded.jpg",
+    "source_run_id": "2026-12-28T10-51-50Z",
+    "algorithm": "style_range",
+    "style": "film_faded",
+    "params": {
+      "brightness": -0.00353,
+      "contrast": 0.942651,
+      "exposure": -0.037324,
+      "fade": 0.169538,
+      "gamma": 1.000025,
+      "grain": 0.04474,
+      "highlights": -0.083808,
+      "saturation": 0.900278,
+      "shadows": 0.134241,
+      "temperature": 0.011284,
+      "tint": 0.043296,
+      "vibrance": 0.02157,
+      "vignette": 0.078078
+    },
+    "grain_seed_policy": {
+      "mode": "regenerate",
+      "source_seed_hex": "0x9433604f"
+    },
+    "source_profile": {
+      "mean_luminance": 0.2121,
+      "luminance_std": 0.2619,
+      "clipping_ratio": 0.03492,
+      "mean_saturation": 0.0228,
+      "dominant_palette": [
+        "#0F1110",
+        "#060807",
+        "#1E2020",
+        "#BEC0C0",
+        "#6E7070"
+      ],
+      "hue_spread": 0.8952,
+      "temperature_bias": -0.0063,
+      "sharpness_local_contrast": 0.01823,
+      "profile_tags": [
+        "low-light",
+        "muted",
+        "high-contrast"
+      ],
+      "profile_bucket": "low-light"
+    },
+    "source_profile_bucket": "low-light",
+    "score_summary": {
+      "score": 86.25,
+      "components": {
+        "score": 86.25,
+        "contrast": 84.86,
+        "exposure_balance": 90.4,
+        "saturation_balance": 66.02,
+        "detail": 100.0,
+        "exposure_score": 90.42,
+        "contrast_score": 84.86,
+        "saturation_score": 67.9,
+        "clipping_score": 99.98,
+        "sharpness_score": 100.0,
+        "color_balance_score": 97.23,
+        "palette_diversity_score": 71.87,
+        "local_contrast_score": 93.68,
+        "highlight_rolloff_score": 99.85,
+        "distinctiveness_score": 71.78,
+        "composition_safety_score": 94.97,
+        "skin_tone_guard_score": 90.68,
+        "palette_harmony_score": 59.22,
+        "dynamic_range_score": 83.92,
+        "mood_distinctiveness_score": 71.78,
+        "artifact_risk_score": 99.98,
+        "mean_luminance": 0.4102,
+        "luminance_std": 0.1512,
+        "mean_saturation": 0.0792,
+        "clip_ratio": 4e-05,
+        "sharpness_raw": 0.08471
+      }
+    },
+    "palette": [
+      "#595C5A",
+      "#9AA099",
+      "#535453",
+      "#4D4E4D",
+      "#4F5250"
+    ],
+    "tags": [
+      "muted",
+      "low-light friendly",
+      "colorful-source friendly"
+    ],
+    "created_date": "2026-12-28",
+    "replay_command": "python -m src.generate --recipe recipe-14cfb4bc47e6209e"
+  },
+  {
     "recipe_id": "recipe-13e4f40440c8398d",
     "name": "Film Faded · low-light",
     "source_output_path": "output/archive/2026-08-14/kb-hi75c-wob-2/2026-08-14T04-46-19Z_01_film_faded.jpg",
@@ -88955,6 +89242,102 @@
     ],
     "created_date": "2026-08-30",
     "replay_command": "python -m src.generate --recipe recipe-50e659df18408a1f"
+  },
+  {
+    "recipe_id": "recipe-cc412bc1ddcd2ab7",
+    "name": "Film Faded · low-light",
+    "source_output_path": "output/archive/2026-12-28/kb-hi75c-wob-1/2026-12-28T10-51-50Z_01_film_faded.jpg",
+    "source_run_id": "2026-12-28T10-51-50Z",
+    "algorithm": "diversity_explorer",
+    "style": "film_faded",
+    "params": {
+      "brightness": 0.030645,
+      "contrast": 1.245714,
+      "exposure": -0.037665,
+      "fade": 0.169342,
+      "gamma": 1.041917,
+      "grain": 0.012661,
+      "highlights": -0.008426,
+      "saturation": 1.124398,
+      "shadows": 0.129127,
+      "temperature": 0.218616,
+      "tint": -0.010034,
+      "vibrance": 0.058923,
+      "vignette": 0.083943
+    },
+    "grain_seed_policy": {
+      "mode": "regenerate",
+      "source_seed_hex": "0x3b9fef9c"
+    },
+    "source_profile": {
+      "mean_luminance": 0.228,
+      "luminance_std": 0.1986,
+      "clipping_ratio": 0.16265,
+      "mean_saturation": 0.0045,
+      "dominant_palette": [
+        "#434342",
+        "#060606",
+        "#262625",
+        "#545352",
+        "#9B9A98"
+      ],
+      "hue_spread": 0.0,
+      "temperature_bias": 0.0042,
+      "sharpness_local_contrast": 0.02877,
+      "profile_tags": [
+        "low-light",
+        "muted"
+      ],
+      "profile_bucket": "low-light"
+    },
+    "source_profile_bucket": "low-light",
+    "score_summary": {
+      "score": 84.05,
+      "components": {
+        "score": 84.05,
+        "contrast": 89.87,
+        "exposure_balance": 82.93,
+        "saturation_balance": 61.14,
+        "detail": 95.68,
+        "exposure_score": 83.6,
+        "contrast_score": 89.87,
+        "saturation_score": 74.62,
+        "clipping_score": 99.19,
+        "sharpness_score": 95.68,
+        "color_balance_score": 81.93,
+        "palette_diversity_score": 44.77,
+        "local_contrast_score": 71.46,
+        "highlight_rolloff_score": 98.52,
+        "distinctiveness_score": 87.07,
+        "composition_safety_score": 90.68,
+        "skin_tone_guard_score": 81.75,
+        "palette_harmony_score": 72.8,
+        "dynamic_range_score": 87.4,
+        "mood_distinctiveness_score": 87.07,
+        "artifact_risk_score": 99.35,
+        "mean_luminance": 0.3803,
+        "luminance_std": 0.1645,
+        "mean_saturation": 0.0976,
+        "clip_ratio": 0.00162,
+        "sharpness_raw": 0.05262
+      }
+    },
+    "palette": [
+      "#716457",
+      "#35383A",
+      "#56514C",
+      "#806F5F",
+      "#CFAC8A"
+    ],
+    "tags": [
+      "high contrast",
+      "muted",
+      "warm",
+      "low-light friendly",
+      "colorful-source friendly"
+    ],
+    "created_date": "2026-12-28",
+    "replay_command": "python -m src.generate --recipe recipe-cc412bc1ddcd2ab7"
   },
   {
     "recipe_id": "recipe-61215cba099b5b00",
@@ -104167,6 +104550,100 @@
     ],
     "created_date": "2026-12-14",
     "replay_command": "python -m src.generate --recipe recipe-2d752f18493ab447"
+  },
+  {
+    "recipe_id": "recipe-118f380e28444065",
+    "name": "Adaptive Auto Enhance · low-light",
+    "source_output_path": "output/archive/2026-12-28/kb-hi75c-wob-1/2026-12-28T10-51-50Z_02_adaptive_auto_enhance.jpg",
+    "source_run_id": "2026-12-28T10-51-50Z",
+    "algorithm": "adaptive_auto_enhance",
+    "style": "adaptive_auto_enhance",
+    "params": {
+      "brightness": 0.050364,
+      "contrast": 1.09139,
+      "exposure": 0.259601,
+      "fade": 0.035866,
+      "gamma": 0.900671,
+      "grain": 0.00581,
+      "highlights": -0.18,
+      "saturation": 1.147292,
+      "shadows": 0.0555,
+      "temperature": -0.002174,
+      "tint": -0.015694,
+      "vibrance": 0.266652,
+      "vignette": 0.07354
+    },
+    "grain_seed_policy": {
+      "mode": "regenerate",
+      "source_seed_hex": "0x109ff532"
+    },
+    "source_profile": {
+      "mean_luminance": 0.228,
+      "luminance_std": 0.1986,
+      "clipping_ratio": 0.16265,
+      "mean_saturation": 0.0045,
+      "dominant_palette": [
+        "#434342",
+        "#060606",
+        "#262625",
+        "#545352",
+        "#9B9A98"
+      ],
+      "hue_spread": 0.0,
+      "temperature_bias": 0.0042,
+      "sharpness_local_contrast": 0.02877,
+      "profile_tags": [
+        "low-light",
+        "muted"
+      ],
+      "profile_bucket": "low-light"
+    },
+    "source_profile_bucket": "low-light",
+    "score_summary": {
+      "score": 80.33,
+      "components": {
+        "score": 80.33,
+        "contrast": 97.02,
+        "exposure_balance": 78.03,
+        "saturation_balance": 43.23,
+        "detail": 100.0,
+        "exposure_score": 78.18,
+        "contrast_score": 97.02,
+        "saturation_score": 44.05,
+        "clipping_score": 99.82,
+        "sharpness_score": 100.0,
+        "color_balance_score": 98.14,
+        "palette_diversity_score": 27.49,
+        "local_contrast_score": 73.89,
+        "highlight_rolloff_score": 99.4,
+        "distinctiveness_score": 92.11,
+        "composition_safety_score": 88.07,
+        "skin_tone_guard_score": 91.12,
+        "palette_harmony_score": 54.98,
+        "dynamic_range_score": 94.53,
+        "mood_distinctiveness_score": 92.11,
+        "artifact_risk_score": 99.86,
+        "mean_luminance": 0.3597,
+        "luminance_std": 0.1905,
+        "mean_saturation": 0.0151,
+        "clip_ratio": 0.00036,
+        "sharpness_raw": 0.05556
+      }
+    },
+    "palette": [
+      "#6B6868",
+      "#252425",
+      "#4B4A4B",
+      "#7A7777",
+      "#B4AFB1"
+    ],
+    "tags": [
+      "clean",
+      "low-light friendly",
+      "colorful-source friendly"
+    ],
+    "created_date": "2026-12-28",
+    "replay_command": "python -m src.generate --recipe recipe-118f380e28444065"
   },
   {
     "recipe_id": "recipe-aba27a3fb68f8386",
