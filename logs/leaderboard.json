@@ -5413,6 +5413,111 @@
     "best_for_source_today": true
   },
   {
+    "run_id": "2027-01-01T10-42-23Z",
+    "run_date": "2027-01-01",
+    "source_path": "sources/coffee-shop-outdoor.png",
+    "source_name": "coffee-shop-outdoor.png",
+    "source_slug": "coffee-shop-outdoor",
+    "source_sha256": "e794844cab5d7eee5418404c14ab8d5bc4f163ffa9ee11d59b3a8dcda8aed629",
+    "style": "palette_cinematic",
+    "style_description": "Chose temperature and split tones from palette spread and warm/cool bias.",
+    "algorithm": "palette_cinematic",
+    "algorithm_description": "Palette-aware cinematic split tone based on dominant hues.",
+    "source_profile": {
+      "mean_luminance": 0.5167,
+      "luminance_std": 0.2037,
+      "clipping_ratio": 0.00443,
+      "mean_saturation": 0.2585,
+      "dominant_palette": [
+        "#6188BA",
+        "#749BCA",
+        "#32404A",
+        "#7AA3D1",
+        "#BECBD8"
+      ],
+      "hue_spread": 0.0826,
+      "temperature_bias": -0.2494,
+      "sharpness_local_contrast": 0.01709,
+      "profile_tags": [
+        "colorful"
+      ],
+      "profile_bucket": "colorful"
+    },
+    "source_profile_bucket": "colorful",
+    "source_profile_tags": [
+      "colorful"
+    ],
+    "selection_reason": "Best quality candidate",
+    "candidate_rank": 1,
+    "diversity_score": 100.0,
+    "overall_selection_score": 103.34,
+    "badges": [
+      "Palette-aware",
+      "Best for source"
+    ],
+    "index": 1,
+    "params": {
+      "exposure": -0.021483,
+      "brightness": 0.014328,
+      "contrast": 1.206754,
+      "saturation": 0.997451,
+      "vibrance": 0.104456,
+      "temperature": 0.107391,
+      "tint": 0.006691,
+      "shadows": -0.052991,
+      "highlights": 0.001704,
+      "shadow_tone": "#243B8F",
+      "highlight_tone": "#FFAA4D",
+      "split_strength": 0.400482,
+      "split_balance": 0.082688,
+      "gamma": 1.01723,
+      "fade": 0.026083,
+      "vignette": 0.208557,
+      "grain": 0.015965
+    },
+    "grain_seed_hex": "0x18252c21",
+    "output_path": "output/archive/2027-01-01/coffee-shop-outdoor/2027-01-01T10-42-23Z_01_palette_cinematic.jpg",
+    "latest_path": "output/latest/coffee-shop-outdoor/01_palette_cinematic.jpg",
+    "score": {
+      "score": 94.03,
+      "contrast": 98.81,
+      "exposure_balance": 97.07,
+      "saturation_balance": 66.04,
+      "detail": 92.08,
+      "exposure_score": 100.0,
+      "contrast_score": 98.81,
+      "saturation_score": 99.99,
+      "clipping_score": 97.07,
+      "sharpness_score": 92.08,
+      "color_balance_score": 66.05,
+      "palette_diversity_score": 87.7,
+      "local_contrast_score": 69.78,
+      "highlight_rolloff_score": 99.59,
+      "distinctiveness_score": 97.39,
+      "composition_safety_score": 97.65,
+      "skin_tone_guard_score": 61.14,
+      "palette_harmony_score": 99.08,
+      "dynamic_range_score": 93.91,
+      "mood_distinctiveness_score": 97.39,
+      "artifact_risk_score": 97.65,
+      "mean_luminance": 0.4995,
+      "luminance_std": 0.2014,
+      "mean_saturation": 0.218,
+      "clip_ratio": 0.00587,
+      "sharpness_raw": 0.05064
+    },
+    "palette": [
+      "#60809E",
+      "#7C9BB5",
+      "#2C3951",
+      "#8FA4B5",
+      "#C7BDA6"
+    ],
+    "width": 691,
+    "height": 862,
+    "best_for_source_today": true
+  },
+  {
     "run_id": "2026-09-02T07-38-19Z",
     "run_date": "2026-09-02",
     "source_path": "sources/coffee-shop-outdoor.png",
@@ -8903,105 +9008,5 @@
     "width": 691,
     "height": 862,
     "best_for_source_today": true
-  },
-  {
-    "run_id": "2026-11-09T10-54-44Z",
-    "run_date": "2026-11-09",
-    "source_path": "sources/coffee-shop-outdoor.png",
-    "source_name": "coffee-shop-outdoor.png",
-    "source_slug": "coffee-shop-outdoor",
-    "source_sha256": "e794844cab5d7eee5418404c14ab8d5bc4f163ffa9ee11d59b3a8dcda8aed629",
-    "style": "film_faded",
-    "style_description": "Intentionally varied exposure, color, and contrast while retaining configured grade controls.",
-    "algorithm": "diversity_explorer",
-    "algorithm_description": "Experimental wide sampler that explores varied looks.",
-    "source_profile": {
-      "mean_luminance": 0.5167,
-      "luminance_std": 0.2037,
-      "clipping_ratio": 0.00443,
-      "mean_saturation": 0.2585,
-      "dominant_palette": [
-        "#6188BA",
-        "#749BCA",
-        "#32404A",
-        "#7AA3D1",
-        "#BECBD8"
-      ],
-      "hue_spread": 0.0826,
-      "temperature_bias": -0.2494,
-      "sharpness_local_contrast": 0.01709,
-      "profile_tags": [
-        "colorful"
-      ],
-      "profile_bucket": "colorful"
-    },
-    "source_profile_bucket": "colorful",
-    "source_profile_tags": [
-      "colorful"
-    ],
-    "selection_reason": "Balanced quality with visual and algorithm diversity",
-    "candidate_rank": 2,
-    "diversity_score": 23.48,
-    "overall_selection_score": 86.25,
-    "badges": [
-      "Experimental"
-    ],
-    "index": 2,
-    "params": {
-      "exposure": -0.175957,
-      "brightness": -0.001507,
-      "contrast": 1.349627,
-      "saturation": 1.314204,
-      "vibrance": 0.029875,
-      "temperature": 0.166004,
-      "tint": -0.008973,
-      "shadows": 0.153595,
-      "highlights": -0.094379,
-      "gamma": 1.132384,
-      "fade": 0.086672,
-      "vignette": 0.142827,
-      "grain": 0.04169
-    },
-    "grain_seed_hex": "0xf91158c1",
-    "output_path": "output/archive/2026-11-09/coffee-shop-outdoor/2026-11-09T10-54-44Z_02_film_faded.jpg",
-    "latest_path": "output/latest/coffee-shop-outdoor/02_film_faded.jpg",
-    "score": {
-      "score": 93.7,
-      "contrast": 88.01,
-      "exposure_balance": 95.27,
-      "saturation_balance": 62.74,
-      "detail": 100.0,
-      "exposure_score": 97.26,
-      "contrast_score": 88.01,
-      "saturation_score": 98.48,
-      "clipping_score": 97.95,
-      "sharpness_score": 100.0,
-      "color_balance_score": 63.71,
-      "palette_diversity_score": 96.04,
-      "local_contrast_score": 93.68,
-      "highlight_rolloff_score": 98.05,
-      "distinctiveness_score": 99.72,
-      "composition_safety_score": 96.98,
-      "skin_tone_guard_score": 58.29,
-      "palette_harmony_score": 99.8,
-      "dynamic_range_score": 84.77,
-      "mood_distinctiveness_score": 99.72,
-      "artifact_risk_score": 98.36,
-      "mean_luminance": 0.4528,
-      "luminance_std": 0.1594,
-      "mean_saturation": 0.248,
-      "clip_ratio": 0.00409,
-      "sharpness_raw": 0.08471
-    },
-    "palette": [
-      "#5F86A5",
-      "#52769B",
-      "#364249",
-      "#6E8AA5",
-      "#B9A996"
-    ],
-    "width": 691,
-    "height": 862,
-    "best_for_source_today": false
   }
 ]
